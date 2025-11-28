@@ -1,0 +1,20 @@
+{
+  "lib/ABI-Encoder-Utills": {
+    "rev": "388a364f17418b374fc04caa5414e59d13d59004"
+  },
+  "lib/ABI-Encoder-Utils": {
+    "rev": "388a364f17418b374fc04caa5414e59d13d59004"
+  },
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.11.0",
+      "rev": "8e40513d678f392f398620b3ef2b418648b33e89"
+    }
+  },
+  "lib/openzeppelin-contracts": {
+    "tag": {
+      "name": "v5.5.0",
+      "rev": "fcbae5394ae8ad52d8e580a3477db99814b9d565"
+    }
+  }
+}

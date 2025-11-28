@@ -1,0 +1,12 @@
+[submodule "lib/forge-std"]
+	path = lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "lib/ABI-Encoder-Utills"]
+	path = lib/ABI-Encoder-Utills
+	url = https://github.com/JulioCe98/ABI-Encoder-Utills
+[submodule "lib/ABI-Encoder-Utils"]
+	path = lib/ABI-Encoder-Utils
+	url = https://github.com/JulioCe98/ABI-Encoder-Utils
+[submodule "lib/openzeppelin-contracts"]
+	path = lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
